@@ -1,0 +1,12 @@
+# .NET
+backend/bin/
+backend/obj/
+*.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Archives
+*.zip
